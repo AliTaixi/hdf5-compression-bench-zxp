@@ -1,0 +1,35 @@
+# 构建目录
+build/
+cmake-build-*/
+
+# 编译产物
+*.o
+*.so
+*.dll
+*.exe
+*.lib
+*.a
+*.dylib
+
+# IDE相关
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# 测试输出
+results/*.csv
+results/*.txt
+
+# 临时文件
+*.tmp
+*.temp
+*~
+
+# 操作系统相关
+.DS_Store
+Thumbs.db
+
+# HDF5文件
+*.hdf5
+!PBG08621_pass_6c7986d6_167483a9_0.hdf5

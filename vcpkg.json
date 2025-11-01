@@ -1,0 +1,16 @@
+{
+  "name": "hdf5-compression-bench",
+  "version-string": "1.0.0",
+  "dependencies": [
+    "hdf5",
+    {
+      "name": "hdf5",
+      "features": [
+        "cpp",
+        "zlib",
+        "szip"
+      ]
+    },
+    "gtest"
+  ]
+}
